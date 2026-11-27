@@ -4,6 +4,7 @@ The `watch-game-update` workflow probes Steam every six hours and opens a `game-
 
 ## Procedure
 
+0. **First signal: the tooltip dry-run.** Load a save, open **Domain Limit...**, hover all four delta options, click one, then grep `error.log` for `dlc_`. Any line there means a reachable `limit` reads a variable the dry-run pass cannot see; see section 11 of `docs/game-internals.md`.
 1. Read the `game-update` issue; it records the new build id and the last verified one.
 2. Run **validate** (`validate.yml`) on the self-hosted runner against the new build. Fix every new ck3-tiger report; add a baseline entry only with a written justification.
 3. Run the runtime checklist (`tests/runtime/checklist.md`), at minimum R1–R9 and R16.

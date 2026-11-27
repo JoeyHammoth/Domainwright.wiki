@@ -2,7 +2,7 @@
 
 A Crusader Kings III mod that gives you the domain limit dial. The repository is the source of truth; this wiki is the field manual.
 
-> **Status:** 0.1.0-dev. The scripted core and the menu are built and pass static checks, but nothing has been validated in a running game yet. Back up a save before trying it.
+> **Status:** 0.1.0-dev. The scripted core and the menu are built and pass static checks. A live session on build 1.20.1.1 now loads, opens the menu and quits with no script error naming a `dlc_` identifier; the ladder's visible effect in the UI is still unobserved. Back up a save before trying it.
 
 | Page | What it answers |
 | --- | --- |

@@ -14,6 +14,7 @@ That is the same check CI runs. It verifies the descriptor and metadata, the fol
 - Overriding a vanilla file instead of adding one.
 - Redefining a vanilla on_action/effect/trigger/game rule instead of extending it.
 - Adding an identifier without the `dlc_` prefix.
+- Reading a variable inside a `limit` that an option or an interaction can reach. Use a script value instead; `exists = var:` is the only safe variable access there, and anything else logs errors on every tooltip refresh. See section 11 of `docs/game-internals.md`.
 - Claiming a behaviour works without evidence, or hiding that it was not tested — mark it `[Verify]` instead.
 
 ## Where to read first
